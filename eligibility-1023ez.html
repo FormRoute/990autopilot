@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Form 1023-EZ Eligibility Checker — Am I Eligible? | 990 Autopilot</title>
+<meta name="description" content="Free 60-second Form 1023-EZ eligibility check. Answer 8 questions and find out instantly whether your nonprofit can use the streamlined 1023-EZ to get 501(c)(3) status — or needs the full Form 1023. No login.">
+<link rel="canonical" href="https://990autopilot.com/eligibility-1023ez.html">
+<meta property="og:title" content="Free Form 1023-EZ Eligibility Checker">
+<meta property="og:description" content="Answer 8 quick questions and see instantly whether your nonprofit qualifies for the streamlined 1023-EZ.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://990autopilot.com/eligibility-1023ez.html">
+<style>
+  :root{--navy:#0d2b45;--navy2:#123a5e;--green:#1e9e6a;--green-d:#177a52;--amber:#b45309;--amber-bg:#fef3e2;--danger:#b91c1c;--dangerbg:#fdecea;--okbg:#eafaf2;--ink:#1a2733;--mut:#5b6b7a;--line:#e3e9ef;--bg:#f7fafc;--card:#fff;--rad:12px}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  .wrap{max-width:680px;margin:0 auto;padding:28px 20px 70px}
+  .logo{font-weight:800;font-size:1.15rem;color:var(--navy);text-decoration:none;display:inline-block;margin-bottom:18px}
+  .logo span{color:var(--green)}
+  h1{font-size:1.75rem;color:var(--navy);font-weight:800;margin-bottom:8px}
+  .lede{color:var(--mut);margin-bottom:6px}
+  .pill{display:inline-block;background:var(--okbg);color:var(--green-d);font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:14px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--rad);padding:20px;margin-bottom:14px}
+  label{font-weight:600;display:block;margin-bottom:6px;font-size:.96rem}
+  .hint{font-size:13px;color:var(--mut);margin:-2px 0 10px}
+  input{width:100%;padding:11px 13px;font-size:16px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font-family:inherit}
+  .q{margin-bottom:18px}
+  .chk{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+  .chk button{flex:1;min-width:90px;padding:10px;border:1px solid var(--line);background:#fff;border-radius:9px;font-size:14px;cursor:pointer;color:var(--ink)}
+  .chk button.sel{border-color:var(--green);background:var(--okbg);font-weight:700}
+  .verdict{display:none;border-radius:10px;padding:18px;margin-top:4px;border:1px solid;font-size:1rem}
+  .v-ok{background:var(--okbg);border-color:#bfe6d2}
+  .v-warn{background:var(--amber-bg);border-color:#f3ddc0}
+  .v-no{background:var(--dangerbg);border-color:#f6cfcb}
+  .btn{display:inline-block;width:100%;text-align:center;background:var(--green);color:#fff;border:0;padding:14px;font-size:16px;font-weight:700;border-radius:10px;cursor:pointer;text-decoration:none}
+  .btn:hover{background:var(--green-d)}
+  .btn.navy{background:var(--navy)}
+  .lead{display:none;margin-top:16px;background:#fff;border:1px dashed var(--line);border-radius:10px;padding:16px}
+  .leadok{display:none;color:var(--green-d);font-weight:600;margin-top:10px}
+  .disc{color:var(--mut);font-size:12px;line-height:1.55;margin-top:24px}
+  .faq{margin-top:30px}
+  .faq h2{font-size:1.25rem;color:var(--navy);margin-bottom:12px}
+  .faq .qa{border-top:1px solid var(--line);padding:14px 0}
+  .faq .qa b{color:var(--navy)}
+  a.inline{color:var(--green-d);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="logo" href="/">990<span>Autopilot</span></a>
+  <div class="pill">Free · 60 seconds · no login</div>
+  <h1>Are you eligible for the streamlined Form 1023-EZ?</h1>
+  <p class="lede">Most new nonprofits can get 501(c)(3) status with the short <b>Form 1023-EZ</b> instead of the long, expensive full Form 1023. Answer 8 quick questions and find out which path is yours — instantly.</p>
+
+  <div class="card" style="margin-top:18px">
+    <div class="q"><label>Do you expect annual gross receipts of $50,000 or less for the next 3 years?</label>
+      <div class="chk" data-q="recF"><button data-v="yes">Yes</button><button data-v="no">No / unsure</button></div></div>
+    <div class="q"><label>Were your gross receipts $50,000 or less in each of the past 3 years (or are you brand new)?</label>
+      <div class="chk" data-q="recP"><button data-v="yes">Yes / new</button><button data-v="no">No</button></div></div>
+    <div class="q"><label>Are your total assets under $250,000?</label>
+      <div class="chk" data-q="assets"><button data-v="yes">Yes</button><button data-v="no">No / unsure</button></div></div>
+    <div class="q"><label>Is the organization any of these: a church, school/college, hospital or medical-research org, HMO, private foundation, or a "supporting organization" for another nonprofit?</label>
+      <div class="chk" data-q="excluded"><button data-v="no">None of these</button><button data-v="yes">Yes, one of these</button></div></div>
+    <div class="q"><label>Is it formed in the U.S. and does it already have its own EIN?</label>
+      <div class="hint">The EIN is a free federal ID number. If you don't have one yet, choose "Not yet."</div>
+      <div class="chk" data-q="formed"><button data-v="yes">Yes, have EIN</button><button data-v="no">Not yet</button></div></div>
+    <div class="q"><label>What is the legal structure?</label>
+      <div class="chk" data-q="entity"><button data-v="corp">Nonprofit corporation</button><button data-v="assoc">Unincorporated assoc.</button><button data-v="trust">Trust</button><button data-v="llc">LLC</button></div></div>
+    <div class="q"><label>Do your Articles of Incorporation include a 501(c)(3) purpose clause AND a dissolution clause (assets go to another tax-exempt org if you close)?</label>
+      <div class="chk" data-q="articles"><button data-v="yes">Yes</button><button data-v="unsure">Not sure</button><button data-v="no">No</button></div></div>
+    <div class="q" style="margin-bottom:6px"><label>Will most of your funding come from a single family, person, or source (rather than the general public or many donors)?</label>
+      <div class="chk" data-q="funding"><button data-v="no">Broad / public support</button><button data-v="yes">Mostly one source</button></div></div>
+
+    <div class="verdict" id="verdict"></div>
+
+    <div class="lead" id="lead">
+      <label for="email">Want your result and a free 1023-EZ readiness checklist emailed to you?</label>
+      <div class="hint">We'll send your result plus the exact documents you'll need. No spam; unsubscribe anytime.</div>
+      <input id="email" type="email" placeholder="you@example.org">
+      <div style="height:10px"></div>
+      <button class="btn" id="leadBtn">Email me my result &amp; checklist</button>
+      <div class="leadok" id="leadok">✓ On its way — check your inbox shortly. Thank you!</div>
+    </div>
+  </div>
+
+  <p class="disc" id="topdisc" style="margin-top:8px">
+    This checker gives a quick, general read on IRS eligibility rules for Form 1023-EZ — it is not legal or tax advice, and the IRS makes the final determination. Eligibility rules are set by the IRS and can change.
+  </p>
+
+  <div class="faq">
+    <h2>Form 1023-EZ, in plain English</h2>
+    <div class="qa"><b>What is Form 1023-EZ?</b><br>It's the IRS's streamlined, three-page application for 501(c)(3) tax-exempt status. Smaller nonprofits that qualify can use it instead of the long Form 1023, which runs 40+ pages and carries a $600 IRS user fee.</div>
+    <div class="qa"><b>Who can use it?</b><br>Generally, U.S. organizations that expect $50,000 or less in annual gross receipts (and had $50,000 or less in each of the past 3 years), hold under $250,000 in total assets, and are not a church, school, hospital, HMO, private foundation, or supporting organization. The checker above walks through each test.</div>
+    <div class="qa"><b>How much does it cost?</b><br>The IRS user fee for Form 1023-EZ is $275, paid at Pay.gov. 990 Autopilot prepares and files it for you — $549 all-in (our $274 preparation &amp; filing fee plus the $275 IRS fee), one payment, nothing else to pay.</div>
+    <div class="qa"><b>How long does approval take?</b><br>The IRS typically processes an accepted 1023-EZ within about 2–4 weeks, though times vary.</div>
+    <div class="qa"><b>What if I'm not eligible for the EZ?</b><br>You'd use the full Form 1023 instead. Finish the checker and we'll point you to the right path either way.</div>
+  </div>
+
+  <p class="disc">
+    990 Autopilot is a service of FormRoute LLC. We are a filing and preparation service — not a law firm, CPA firm, or tax advisor, and we are not affiliated with the IRS or any government agency. The $275 IRS user fee is set and collected by the IRS at Pay.gov. This page is general information, not legal or tax advice.
+  </p>
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is Form 1023-EZ?","acceptedAnswer":{"@type":"Answer","text":"Form 1023-EZ is the IRS's streamlined three-page application for 501(c)(3) tax-exempt status. Qualifying smaller nonprofits can use it instead of the long Form 1023."}},
+{"@type":"Question","name":"Who is eligible to file Form 1023-EZ?","acceptedAnswer":{"@type":"Answer","text":"Generally U.S. organizations expecting $50,000 or less in annual gross receipts, with under $250,000 in total assets, that are not a church, school, hospital, HMO, private foundation, or supporting organization."}},
+{"@type":"Question","name":"How much does Form 1023-EZ cost?","acceptedAnswer":{"@type":"Answer","text":"The IRS user fee is $275, paid at Pay.gov. 990 Autopilot prepares and files it for $549 all-in, which includes the $275 IRS fee."}},
+{"@type":"Question","name":"How long does 1023-EZ approval take?","acceptedAnswer":{"@type":"Answer","text":"The IRS typically processes an accepted Form 1023-EZ within about 2 to 4 weeks, though times vary."}}
+]}
+</script>
+
+<script>
+// Lead capture only (email + eligibility verdict). Must not start any checkout or payment.
+window.LEAD_WEBHOOK_URL = 'https://hook.us2.make.com/blq0s5nj885skl8r4bmojy8bc4ys0ina';
+
+var e={recF:null,recP:null,assets:null,excluded:null,formed:null,entity:null,articles:null,funding:null};
+document.querySelectorAll('.chk').forEach(function(g){
+  var q=g.getAttribute('data-q');
+  g.querySelectorAll('button').forEach(function(b){
+    b.addEventListener('click',function(){
+      g.querySelectorAll('button').forEach(function(x){x.classList.remove('sel');});
+      b.classList.add('sel'); e[q]=b.getAttribute('data-v'); render();
+    });
+  });
+});
+
+function computeVerdict(){
+  var core=['recF','recP','assets','excluded','formed','entity','articles','funding'];
+  if(core.some(function(k){return e[k]===null;})) return null;
+  var fails=[], flags=[];
+  if(e.recF==='no') fails.push('Projected gross receipts may exceed $50,000 — the full Form 1023 would apply.');
+  if(e.recP==='no') fails.push('Past gross receipts exceeded $50,000 — the full Form 1023 would apply.');
+  if(e.assets==='no') fails.push('Total assets of $250,000 or more make the 1023-EZ unavailable.');
+  if(e.excluded==='yes') fails.push("Churches, schools, hospitals, HMOs, private foundations, and supporting organizations can't use the 1023-EZ.");
+  if(e.articles==='no') fails.push('Your Articles are missing the required purpose and/or dissolution clause — that must be fixed with your state before applying.');
+  if(e.entity==='llc') flags.push("LLC applicants have special IRS conditions — we'll confirm yours qualifies.");
+  if(e.articles==='unsure') flags.push("We'll review your Articles for the required clauses.");
+  if(e.funding==='yes') flags.push('Funding from mostly one source can affect public-charity status — worth a closer look.');
+  if(e.formed==='no') flags.push("You'll need an EIN first (it's free) — we'll point you to it.");
+  if(fails.length) return {k:'no',fails:fails,flags:flags};
+  if(flags.length) return {k:'warn',flags:flags};
+  return {k:'ok'};
+}
+
+function render(){
+  var r=computeVerdict(); if(!r) return;
+  var v=document.getElementById('verdict'); v.style.display='block';
+  document.getElementById('lead').style.display='block';
+  var cta_ok='<div style="height:12px"></div><a class="btn" href="/start-a-nonprofit.html">Have us file it for you — $549 all-in &rarr;</a>';
+  var cta_soft='<div style="height:12px"></div><a class="btn navy" href="/start-a-nonprofit.html">See how we can help &rarr;</a>';
+  if(r.k==='no'){
+    v.className='verdict v-no';
+    v.innerHTML='<b>The streamlined 1023-EZ likely isn\'t available here.</b><br>'+r.fails.join('<br>')+'<br><br>That\'s okay — most of these organizations use the full Form 1023 instead. Tell us about yours and we\'ll point you to the right path before you pay anything.'+cta_soft;
+  } else if(r.k==='warn'){
+    v.className='verdict v-warn';
+    v.innerHTML='<b>Looks promising — with a couple of things to confirm first:</b><br>'+r.flags.join('<br>')+'<br><br>These are common and usually fixable. We can review them and file the 1023-EZ for you.'+cta_ok;
+  } else {
+    v.className='verdict v-ok';
+    v.innerHTML='<b>Good news — your organization looks eligible for the streamlined Form 1023-EZ.</b><br>That\'s the fast, low-cost path to 501(c)(3) status. We can prepare and file it for you, and pay the $275 IRS fee on your behalf.'+cta_ok;
+  }
+}
+
+document.getElementById('leadBtn').addEventListener('click',function(){
+  var email=document.getElementById('email').value.trim();
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){alert('Please enter a valid email.');return;}
+  var r=computeVerdict();
+  var payload={email:email, source:'1023ez-eligibility-checker', eligibility_verdict:(r?r.k:null), eligibility_answers:e};
+  if(window.LEAD_WEBHOOK_URL){
+    fetch(window.LEAD_WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}).catch(function(){});
+  }
+  document.getElementById('leadBtn').style.display='none';
+  document.getElementById('leadok').style.display='block';
+});
+</script>
+</body>
+</html>
