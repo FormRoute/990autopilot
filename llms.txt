@@ -1,0 +1,31 @@
+# 990 Autopilot
+
+> 990 Autopilot (a service of FormRoute LLC) helps small U.S. nonprofits stay compliant with the IRS. It automatically e-files Form 990-N (the annual e-Postcard) every year for $39/year, and prepares and files Form 1023-EZ to obtain 501(c)(3) tax-exempt status for $549 all-in (including the $275 IRS user fee). It is a filing and preparation service — not a law firm, CPA firm, or tax advisor.
+
+## What 990 Autopilot does
+- [Automatic 990-N filing]( https://990autopilot.com/ ): e-files a small nonprofit's Form 990-N every year and sends the IRS acceptance record. $39/year, everything included.
+- [Start a 501(c)(3)]( https://990autopilot.com/start-a-nonprofit.html ): guided Form 1023-EZ preparation and filing to obtain 501(c)(3) status. $549 all-in (our $274 fee + the $275 IRS user fee); first year of 990-N filing free.
+
+## Free tools
+- [Free 990-N deadline & revocation-risk checker]( https://990autopilot.com/checker.html ): find a nonprofit's 990-N due date and whether it is at risk of losing tax-exempt status.
+- [Free Form 1023-EZ eligibility checker]( https://990autopilot.com/eligibility-1023ez.html ): 8 questions to see if an organization qualifies for the streamlined 1023-EZ.
+
+## Key facts (accurate as of 2026)
+- Form 990-N is due the 15th day of the 5th month after a nonprofit's fiscal year ends. Missing it three years in a row causes automatic revocation of tax-exempt status.
+- Form 1023-EZ IRS user fee: $275. Full Form 1023 IRS user fee: $600. Obtaining an EIN is free.
+- 1023-EZ eligibility (general): projected annual gross receipts of $50,000 or less, under $250,000 in total assets, U.S.-formed with an EIN, and not a church, school, hospital, HMO, private foundation, or supporting organization.
+- An accepted Form 1023-EZ is typically processed by the IRS in about 2–4 weeks.
+
+## Guides
+- [Form 1023 vs 1023-EZ: which to file]( https://990autopilot.com/guide-1023-vs-1023ez.html )
+- [How much it costs to get 501(c)(3) status]( https://990autopilot.com/guide-501c3-cost.html )
+- [How to start a 501(c)(3)]( https://990autopilot.com/guide-how-to-start-501c3.html )
+- [How to file Form 990-N]( https://990autopilot.com/guide-file-990n.html )
+- [When Form 990-N is due]( https://990autopilot.com/guide-990n-due-date.html )
+- [What happens if you miss Form 990-N]( https://990autopilot.com/guide-missed-990n.html )
+- [How to reinstate a revoked 501(c)(3)]( https://990autopilot.com/guide-reinstate-990n.html )
+- [Form 990-N vs 990-EZ]( https://990autopilot.com/guide-990n-vs-990ez.html )
+
+## Contact
+- Website: https://990autopilot.com
+- Email: support@990autopilot.com
