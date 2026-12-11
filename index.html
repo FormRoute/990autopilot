@@ -97,6 +97,8 @@
   .reassure .rr b{color:var(--navy)}
   .reassure .ck{color:var(--green);font-weight:800;flex:none}
   .urg{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #f3ddc0;color:var(--amber);font-weight:700;font-size:.9rem;border-radius:999px;padding:7px 16px;margin:18px 0 2px}
+  .stepbar{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green-d);margin-bottom:18px}
+  .stepbar span{color:var(--mut);font-weight:600;letter-spacing:0;text-transform:none}
 
   /* FAQ */
   .faq{max-width:720px;margin:0 auto}
@@ -243,8 +245,18 @@
     <h2>File your 990-N now</h2>
     <p class="lead">The same information the IRS asks for — nothing more. Your filing is transmitted after checkout, and your IRS acceptance record is emailed to you.</p>
     <div class="formcard">
+      <div class="stepbar" id="stepbar">Step 1 of 2 · <span>about your organization</span></div>
+      <div id="step1">
       <div class="fgrid">
         <div class="fld full"><label for="orgName">Organization legal name <small>(as registered with the IRS)</small></label><input id="orgName" type="text" autocomplete="organization"></div>
+        <div class="fld full"><label for="email">Your email <small>(where we send the IRS acceptance record)</small></label><input id="email" type="email" autocomplete="email"></div>
+      </div>
+      <div class="chk"><input type="checkbox" id="under50k"><label for="under50k">I confirm this organization's gross receipts are <b>normally $50,000 or less</b>, making it eligible to file Form 990-N. <a href="#faq" target="_self">Not sure?</a></label></div>
+      <button class="btn btn-big" id="toStep2" onclick="goStep2()" style="width:100%;margin-top:18px">Continue →</button>
+      <p class="renew-note" style="text-align:center">$39/year · everything included · cancel anytime · the whole thing takes about 5 minutes.</p>
+      </div>
+      <div id="step2" style="display:none">
+      <div class="fgrid">
         <div class="fld full"><label for="dba">Other names used (DBA) <small>— optional</small></label><input id="dba" type="text"></div>
         <div class="fld"><label for="ein">EIN <small>(XX-XXXXXXX)</small></label><input id="ein" type="text" inputmode="numeric" placeholder="12-3456789" maxlength="10"></div>
         <div class="fld"><label for="fyEndForm">Fiscal year end month</label>
@@ -270,10 +282,8 @@
         <div class="fld"><label for="officerName">Principal officer — name</label><input id="officerName" type="text"></div>
         <div class="fld"><label for="officerTitle">Principal officer — title <small>(President, Treasurer…)</small></label><input id="officerTitle" type="text"></div>
         <div class="fld full"><label for="website">Organization website <small>— optional</small></label><input id="website" type="text" placeholder="https://"></div>
-        <div class="fld full"><label for="email">Your email <small>(where we send the IRS acceptance record)</small></label><input id="email" type="email" autocomplete="email"></div>
       </div>
 
-      <div class="chk"><input type="checkbox" id="under50k"><label for="under50k">I confirm this organization's gross receipts are <b>normally $50,000 or less</b>, making it eligible to file Form 990-N. <a href="#faq" target="_self">Not sure?</a></label></div>
       <div class="chk"><input type="checkbox" id="notTerminated"><label for="notTerminated">I confirm this organization <b>has not terminated</b> (gone out of business).</label></div>
       <div class="chk"><input type="checkbox" id="authorize"><label for="authorize">I am authorized to act for this organization, and I authorize 990 Autopilot to e-file its Form 990-N <b>this year and each following year</b> based on the information above — after emailing me at least 60 days before each annual filing so I can review, update, or cancel.</label></div>
 
@@ -292,6 +302,7 @@
       <div id="formErr"></div>
       <button class="btn btn-big" id="payBtn" onclick="submitOrder()">Continue to secure payment →</button>
       <p class="renew-note" style="text-align:center">Payments processed by Stripe. We never see your card number.</p>
+    </div>
     </div>
   </div>
 </section>
@@ -398,6 +409,18 @@
     other.textContent = 'Earlier / multiple years — please contact me';
     sel.appendChild(other);
   })();
+
+  window.goStep2 = function(){
+    var org=document.getElementById('orgName').value.trim();
+    var email=document.getElementById('email').value.trim();
+    if(!org){ alert('Please enter your organization\u2019s legal name.'); document.getElementById('orgName').focus(); return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ alert('Please enter a valid email \u2014 it\u2019s where your IRS acceptance record goes.'); document.getElementById('email').focus(); return; }
+    if(!document.getElementById('under50k').checked){ alert('Please confirm gross receipts are normally $50,000 or less \u2014 the IRS eligibility test for Form 990-N.'); return; }
+    document.getElementById('step1').style.display='none';
+    var s2=document.getElementById('step2'); s2.style.display='block';
+    document.getElementById('stepbar').innerHTML='Step 2 of 2 · <span>your filing details</span>';
+    s2.scrollIntoView({behavior:'smooth',block:'start'});
+  };
 
   window.submitOrder = function(){
     document.getElementById('formErr').style.display = 'none';
